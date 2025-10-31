@@ -6,7 +6,6 @@ let currentPlayer = "0";
 
 function handleClick(button) {
   console.log("inside handle click..");
-  console.loog("adding second console");
   // console.log(button.id)
   if (arr[button.id] === "") {
     // console.log('cell is empty...')
